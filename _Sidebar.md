@@ -1,0 +1,1 @@
+Thanks for choosing to try out Cardinal. It's very much a work-in-progress as of the time of writing, so your usage of it pushes me to bring it out as a full, developed product.
