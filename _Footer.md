@@ -1,0 +1,1 @@
+Have you found an issue in the wiki? Please, do us a favour, report it [via an issue](/itshaydendev/cardinal/issues/new)!
